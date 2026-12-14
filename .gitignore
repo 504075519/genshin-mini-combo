@@ -1,0 +1,26 @@
+# Build outputs and UI test captures
+*.exe
+*.pdb
+app.ico
+preview.png
+bound.png
+paused.png
+picker.png
+mavuika.png
+weisna-0.png
+weisna-1.png
+weisna-2.png
+weisna-custom.png
+
+# Local state, editor files and archives
+.vs/
+.vscode/
+*.user
+*.suo
+*.log
+*.bak
+*.bak-*
+*.zip
+.env
+.env.*
+trigger.txt*
